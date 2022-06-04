@@ -19,3 +19,6 @@ Most taxing function, puts everything onto the screen. without calling this, you
 * clearScreen - whether the screens memory should be cleared after rendering. if you want to draw new things to the screen each time,
 then clearing the screen afterwards makes sense. if you would like each render to add things to the screen, and leave the things already there, than set to false.
 
+# Drawing Functions
+```drawPoint()```
+
