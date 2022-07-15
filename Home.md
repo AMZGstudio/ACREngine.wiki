@@ -2,7 +2,10 @@
 ACRE stands for AMZG Console Render Engine, that's what it is. its a way to bridge the gap between console applications, and window applications. everything in the engine is designed to be as intuitive as possible. its usage is for games, but could also be used to enhance the console. for example, colors and speed.
 
 ## Where to get documentation?
-First things first, every release comes with a demo program, which you can look at, to understand ways to use ACRE. Further on in this wiki is documentation for every function. 
+First things first, every release comes with a demo program, which you can look at, to understand ways to use ACRE. Further on in this wiki is documentation for every function.
+
+## How to use ACRE?
+The general way to use ACRE, is to define ACRE_START, and include the header file. Then in your main function, call initalize() (see function documentation). After that, you would open a while loop, and at the end of the loop call render(). This while loop, is your game loop. When you want to draw to the screen, you are given two options: calling the normal drawing functions, (drawPoint, drawRect, drawLine, etc.), or using the advanced functions, (sysDrawPoint, sysDrawRect, sysDrawLine, etc). internally, these are the functions called by drawPoint, drawRect, etc. but contain more parameters, and can be confusing, as it has things like a 'Space'. The sys stands for system, since these are the ones used by the system.
 
 ## How does it work?
 The engine works by allocating 4 buffers, colorFront, colorBack, screenBuffer, and the final buffer. since ACRE uses the console, each character has a foreground color - colorFront, and a background color - colorBack, and the character itself in screenBuffer. Some of the smarter functions require only 1 color parameter, but all the system functions (sys) need a colorFront, and a colorBack.
