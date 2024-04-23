@@ -12,7 +12,9 @@ All of the parameter values can be ```Default```, which will set them to the pre
 * fontWidth - how many pixels wide each character should be on the screen.
 * fontHeight - how many pixels tall each character should be on the screen.
 * colorFront - the default color for the foreground of the screen to be.
-* colorFront - the default color for the background of the screen to b.
+* colorFront - the default color for the background of the screen to be.
+
+***
 
 ```C++
 render(bool clearScreen)
@@ -24,6 +26,43 @@ Most taxing function, puts everything onto the screen. without calling this, you
 then clearing the screen afterwards makes sense. if you would like each render to add things to the screen, and leave the things already there, than set to false.
 
 # Drawing Functions
-```drawPixel()```
+_Note: The (x,y) coordinates for these functions start in the upper left corner and move down to the bottom right corner.
+Meaning: (0,0) is the top left, and (width, height), is the bottom right._
+
+```drawPixel(int x, int y, int color)```
+
+* x - the X coordinate on the screen to draw the pixel.
+* y - the Y coordinate on the screen to draw the pixel.
+* color - the color to draw the pixel. See _colors_ for more info.
+* Returns: Returns a ```Point``` of where it was drawn.
+
+***
+
+drawChar(int x, int y, char character, short color)
+
+drawRect(int xStart, int yStart, int xEnd, int yEnd, short color)
+	
+drawRectFilled(int xStart, int yStart, int xEnd, int yEnd, short color)
+
+drawCircle(int x, int y, int radius, short color)
+
+drawCircleFilled(int x, int y, int radius, short color)
+
+drawTriangle(int x1, int y1, int x2, int y2, int x3, int y3, short color)
+
+drawTriangleFilled(int x1, int y1, int x2, int y2, int x3, int y3, short color)
+
+drawLine(int xStart, int yStart, int xEnd, int yEnd, short color)
+
+drawText(int x, int y, const char* text, Font fontType, short color)
+
+drawNumber(int x, int y, double number, Font fontType, short color)
+
+drawArea(int x, int y, Area areaToDraw)
+
+drawPartialArea(int x, int y, Area areaToDraw, int startAreaX, int startAreaY, int endAreaX, int endAreaY)
+
+
+
 
 
