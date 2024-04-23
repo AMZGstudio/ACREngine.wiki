@@ -20,5 +20,6 @@ Most taxing function, puts everything onto the screen. without calling this, you
 then clearing the screen afterwards makes sense. if you would like each render to add things to the screen, and leave the things already there, than set to false.
 
 # Drawing Functions
-```drawPoint()```
+```drawPixel()```
+
 
