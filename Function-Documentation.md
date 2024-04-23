@@ -1,8 +1,10 @@
 # Boiler plate / setting up
-```initalize(char* consoleTitle, int width, int height, int fontWidth, int fontHeight, int colorFront, int colorBack)```
+```C++
+initalize(char* consoleTitle, int width, int height, int fontWidth, int fontHeight, int colorFront, int colorBack) 
+```
 
-Function sets the console window to the correct dimensions, and does a bunch of behind the scenes things. should be the first thing called.
-All of the parameter values can be 'Default' (without ''), which will set them to the pre-defined values.
+Function starts ACRE and initializes the console window. This should be the first thing called.
+All of the parameter values can be ```Default```, which will set them to the pre-defined values.
 
 * consoleTitle - a string for the console title to be. (the text in the bar)
 * width - how many characters / letters wide for the console to be.
@@ -12,7 +14,9 @@ All of the parameter values can be 'Default' (without ''), which will set them t
 * colorFront - the default color for the foreground of the screen to be.
 * colorFront - the default color for the background of the screen to b.
 
-```render(bool clearScreen)```
+```C++
+render(bool clearScreen)
+```
 
 Most taxing function, puts everything onto the screen. without calling this, you wont see anything.
 
