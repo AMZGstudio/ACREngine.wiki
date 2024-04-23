@@ -29,7 +29,9 @@ then clearing the screen afterwards makes sense. if you would like each render t
 _Note: The (x,y) coordinates for these functions start in the upper left corner and move down to the bottom right corner.
 Meaning: (0,0) is the top left, and (width, height), is the bottom right._
 
-```drawPixel(int x, int y, int color)```
+```C++
+drawPixel(int x, int y, int color)
+```
 
 * x - the X coordinate on the screen to draw the pixel.
 * y - the Y coordinate on the screen to draw the pixel.
@@ -37,31 +39,52 @@ Meaning: (0,0) is the top left, and (width, height), is the bottom right._
 * Returns: Returns a ```Point``` of where it was drawn.
 
 ***
-
+```C++
 drawChar(int x, int y, char character, short color)
-
+```
+```C++
 drawRect(int xStart, int yStart, int xEnd, int yEnd, short color)
-	
+```
+
+```C++
 drawRectFilled(int xStart, int yStart, int xEnd, int yEnd, short color)
+```
 
+```C++
 drawCircle(int x, int y, int radius, short color)
+```
 
+```C++
 drawCircleFilled(int x, int y, int radius, short color)
+```
 
+```C++
 drawTriangle(int x1, int y1, int x2, int y2, int x3, int y3, short color)
+```
 
+```C++
 drawTriangleFilled(int x1, int y1, int x2, int y2, int x3, int y3, short color)
+```
 
+```C++
 drawLine(int xStart, int yStart, int xEnd, int yEnd, short color)
+```
 
+```C++
 drawText(int x, int y, const char* text, Font fontType, short color)
+```
 
+```C++
 drawNumber(int x, int y, double number, Font fontType, short color)
+```
 
+```C++
 drawArea(int x, int y, Area areaToDraw)
+```
 
+```C++
 drawPartialArea(int x, int y, Area areaToDraw, int startAreaX, int startAreaY, int endAreaX, int endAreaY)
-
+```
 
 
 
